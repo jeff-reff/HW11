@@ -8,4 +8,21 @@ public class Snack {
         this.price = price;
         this.quantity = quantity;
     }
+
+    public String getName() {
+        return name;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    @Override
+    public String toString() {
+        return "$" + String.format("%.2f", price) + " per " + name + " - " + quantity + " left";
+    }
 }
